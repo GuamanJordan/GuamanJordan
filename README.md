@@ -1,141 +1,50 @@
-<h1 align="center">Hey there, I'm Jordan Guaman 👋</h1>
-<h3 align="center">Backend Developer & Cybersecurity Enthusiast · Quito, Ecuador 🇪🇨</h3>
+# Hi, I'm Jordan Guamán 👋
 
-<p align="center">
-  <a href="mailto:jordanoguaman09@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-jordanoguaman09-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/jordan-guamán-0217a1270" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Jordan%20Guamán-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/GuamanJordan" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-GuamanJordan-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Quito%2C%20Ecuador-brightgreen?style=for-the-badge&logo=googlemaps&logoColor=white" />
-</p>
+**Junior Full Stack Developer** · Quito, Ecuador 🇪🇨
 
----
+I study Software Engineering at Universidad de las Fuerzas Armadas ESPE. I build web interfaces with React and Svelte, connect them to REST APIs, and test how data moves between the browser and the database. In TaskFlow, for example, you can set a deadline in the React UI, save the task through an Express API, and find it again by filtering your task list.
 
-## 🧑‍💻 About Me
+I'm open to internships and junior full stack roles. I speak Spanish and English. [Email](mailto:jordanoguaman09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jordan-guamán-0217a1270)
 
-```yaml
-name       : Jordan Alexander Guaman Alcivar
-university : Universidad de las Fuerzas Armadas - ESPE
-semester   : 7th — Software Engineering
-focus      : Backend Development · Full Stack · Application Security
-languages  : Spanish (Native) · English (Fluent)
-looking_for: Internship / Junior Backend / Full Stack Role
-```
+## Selected projects
 
-> Software engineer in training with hands-on experience in full stack development and backend systems. Skilled in building RESTful APIs, working with relational databases, and developing data-driven solutions with Python. Strong analytical mindset, focus on **code quality**, and passion for scalable, well-structured software.
+| Project | What I worked on |
+| --- | --- |
+| [TaskFlow](https://github.com/GuamanJordan/TODO-REACT) | A task manager with email verification, priorities, and due dates. The React client calls a Node.js and Express API that stores tasks in MongoDB. |
+| [SymptoLeaf-AI](https://github.com/GuamanJordan/symptoleaf-ai-lab2) | I worked on quality and DevOps for a team building a FastAPI service that records plant diagnoses in Firestore. We check the API against Firebase emulators in GitHub Actions. |
+| [Software Testing Plugin](https://github.com/GuamanJordan/Plugin-Testing) | A Node.js tool that runs functional and load tests and displays the results in a React reporting interface. It also runs as an Electron desktop app. |
+| [Ecuadorian Sign Language for Android](https://github.com/GuamanJordan/AR-LenguaDeSenas) | I helped build an Android app for Ecuadorian Sign Language. It tracks hand movements with MediaPipe and displays signs through a 3D avatar in augmented reality. |
 
----
+I've also worked on **NexaCommerce**, an e-commerce platform with separate services for its catalog, cart, and checkout, and built **Power BI dashboards** from MySQL data using Python and pandas.
 
-## 🛠️ Tech Stack
+## Technologies I've worked with
 
-### Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,bash&theme=dark&perline=10" />
-</p>
+| Area | Technologies |
+| --- | --- |
+| Web interfaces | TypeScript, JavaScript, React, Next.js, Svelte, Vite, Tailwind CSS |
+| Backend APIs | Python, FastAPI, Node.js, Express, Java, Spring Boot, C#, .NET |
+| Databases | PostgreSQL, MongoDB, MySQL, SQLite, Cloud Firestore |
+| Testing and delivery | pytest, Jest, Playwright, GitHub Actions, Docker Compose |
+| Mobile and computer vision | Kotlin, Jetpack Compose, ARCore, MediaPipe, TensorFlow Lite |
 
-### Backend & Frameworks
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,electron&theme=dark&perline=10" />
-</p>
+## Courses and certifications
 
-### Frontend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react&theme=dark&perline=10" />
-</p>
+### Claude Academy
 
-### Databases
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql&theme=dark&perline=10" />
-</p>
+| Completed course | Credential |
+| --- | --- |
+| Introduction to Agent Skills | Completed · No badge issued |
+| Building with the Claude API | [Verify API badge](https://academy.claude.com/verify/1ade28c7e9f8f4fe8eea88853bb914e7) |
+| Introduction to Model Context Protocol | [Verify MCP badge](https://academy.claude.com/verify/1760f6a7ae0be333396f8a020eb5ab4b) |
+| Claude Code in Action | [Verify Claude Code badge](https://academy.claude.com/verify/f510ad7413fb3129e2a5e5c5f11598ec) |
 
-### Data & Visualization
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
+### Other training
 
-### DevOps, Cloud & Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux,postman,vercel&theme=dark&perline=10" />
-</p>
-
-### Practices & Standards
-<p align="center">
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
-  <img src="https://img.shields.io/badge/CI%2FCD-0A0A0A?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Clean%20Code-239120?style=for-the-badge&logo=checkmarx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microservices-FF6C37?style=for-the-badge&logo=apachekafka&logoColor=white" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🛒 NexaCommerce — Microservices E-Commerce Platform
-> **Node.js · Express · PostgreSQL · MongoDB · Docker · JWT**
-
-Microservices-based e-commerce platform with API Gateway architecture. Features secure RESTful services with JWT authentication, service-to-service communication, containerized deployment with Docker, 80%+ unit test coverage, and full technical documentation (SRS, architecture design) following Clean Code principles.
-
----
-
-### ✅ TaskFlow — Task Management System
-> **React · Node.js · Express.js · MongoDB · JWT · Vercel**
-
-Full-stack MERN web application for task management with secure JWT authentication, automated email verification pipelines, and scalable cloud deployment on Vercel, Render, and MongoDB Atlas.
-
----
-
-### 📊 Data Analysis & Visualization System
-> **Python · Pandas · NumPy · MySQL · Power BI**
-
-Data analysis system capable of processing and visualizing 100,000+ records. Built automated ETL pipelines from MySQL and interactive dashboards with Power BI, achieving a 70% reduction in report generation time.
-
----
-
-### 🤖 Software Testing Automation Plugin
-> **Electron · React · Node.js · JavaScript**
-
-Cross-platform desktop application for automated software testing. Integrated a Node.js backend for test execution and reporting, cutting test environment setup time by 50%.
-
----
-
-## 🏅 Certifications & Training
-
-| Year | Certification |
-|------|---------------|
-| 2025 | ☁️ Oracle Data Platform 2025 Certified Foundations Associate — Oracle University |
-| 2025 | 🤖 Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle University |
-| 2024 | ☕ Java Spring Boot Backend Development |
-| 2024 | 🔐 OWASP Top 10 Web Application Security |
-| 2023 | 🌐 RESTful API Design and Best Practices |
-| 2023 | 🐳 Docker and Containerization Fundamentals |
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="mailto:jordanoguaman09@gmail.com">
-    <img src="https://img.shields.io/badge/Send%20me%20an%20email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/jordan-guamán-0217a1270">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/GuamanJordan">
-    <img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <i>"Security is not a feature — it's a foundation."</i>
-</p>
-
+| Year | Certification or course |
+| --- | --- |
+| 2025 | Oracle Data Platform 2025 Certified Foundations Associate — Oracle University |
+| 2025 | Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle University |
+| 2024 | Java Spring Boot Backend Development |
+| 2024 | OWASP Top 10 Web Application Security |
+| 2023 | RESTful API Design and Best Practices |
+| 2023 | Docker and Containerization Fundamentals |
