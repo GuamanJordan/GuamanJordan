@@ -4,9 +4,9 @@
 
 I study Software Engineering at **Universidad de las Fuerzas Armadas ESPE**. I build interfaces with React and Svelte, connect them to REST APIs, and test the whole flow from the browser to the database. I'm open to internships and junior full stack roles. I speak Spanish and English.
 
-📬 [Email me](mailto:jordanoguaman09@gmail.com) &nbsp;·&nbsp; 💼 [Connect on LinkedIn](https://www.linkedin.com/in/jordan-guamán-0217a1270)
+[<img src="./assets/icons/email.svg" width="16" height="16" alt="" /> Email me](mailto:jordanoguaman09@gmail.com) &nbsp;·&nbsp; [<img src="./assets/icons/linkedin.svg" width="16" height="16" alt="" /> Connect on LinkedIn](https://www.linkedin.com/in/jordan-guamán-0217a1270)
 
-## 🛠️ Tech stack
+## <img src="./assets/icons/stack.svg" width="22" height="22" alt="" /> Tech stack
 
 <p align="center">
   <img src="./assets/web.svg" width="335" alt="Web interfaces — React, Svelte, TypeScript and Next.js" />
@@ -27,23 +27,20 @@ I study Software Engineering at **Universidad de las Fuerzas Armadas ESPE**. I b
 
 </details>
 
-## 🚀 Selected projects
+## <img src="./assets/icons/projects.svg" width="22" height="22" alt="" /> Selected projects
 
-✅ **[TaskFlow](https://github.com/GuamanJordan/TODO-REACT)**<br>
+**[<img src="./assets/icons/taskflow.svg" width="16" height="16" alt="" /> TaskFlow](https://github.com/GuamanJordan/TODO-REACT)**<br>
 Set a deadline in React, save the task through an Express API, and find it again by filtering your list. TaskFlow uses MongoDB for storage and verifies new accounts by email.
 
-🌱 **[SymptoLeaf-AI](https://github.com/GuamanJordan/symptoleaf-ai-lab2)**<br>
-I worked on quality and DevOps for a team building a FastAPI service that records plant diagnoses in Firestore. Our GitHub Actions workflow tests the API against Firebase emulators.
-
-🧪 **[Software Testing Plugin](https://github.com/GuamanJordan/Plugin-Testing)**<br>
+**[<img src="./assets/icons/testing.svg" width="16" height="16" alt="" /> Software Testing Plugin](https://github.com/GuamanJordan/Plugin-Testing)**<br>
 Run functional and load tests with Node.js, then explore the results in a React dashboard. The reporting interface also runs as an Electron desktop app.
 
-🤟 **[Ecuadorian Sign Language for Android](https://github.com/GuamanJordan/AR-LenguaDeSenas)**<br>
+**[<img src="./assets/icons/mobile.svg" width="16" height="16" alt="" /> Ecuadorian Sign Language for Android](https://github.com/GuamanJordan/AR-LenguaDeSenas)**<br>
 I helped build an Android app that tracks hand movements with MediaPipe and displays Ecuadorian signs through a 3D avatar in augmented reality.
 
 I've also worked on **NexaCommerce**, an e-commerce platform with separate catalog, cart, and checkout services, and built **Power BI dashboards** from MySQL data using Python and pandas.
 
-## 🎓 Courses and certifications
+## <img src="./assets/icons/training.svg" width="22" height="22" alt="" /> Courses and certifications
 
 ### Claude Academy
 
