@@ -1,50 +1,59 @@
-# Hi, I'm Jordan Guamán 👋
+<h1 align="center">
+  <img src="./assets/quito.svg" width="100%" alt="Jordan Guamán · Junior Full Stack Developer · Quito, Ecuador" />
+</h1>
 
-**Junior Full Stack Developer** · Quito, Ecuador 🇪🇨
+I study Software Engineering at **Universidad de las Fuerzas Armadas ESPE**. I build interfaces with React and Svelte, connect them to REST APIs, and test the whole flow from the browser to the database. I'm open to internships and junior full stack roles. I speak Spanish and English.
 
-I study Software Engineering at Universidad de las Fuerzas Armadas ESPE. I build web interfaces with React and Svelte, connect them to REST APIs, and test how data moves between the browser and the database. In TaskFlow, for example, you can set a deadline in the React UI, save the task through an Express API, and find it again by filtering your task list.
+📬 [Email me](mailto:jordanoguaman09@gmail.com) &nbsp;·&nbsp; 💼 [Connect on LinkedIn](https://www.linkedin.com/in/jordan-guamán-0217a1270)
 
-I'm open to internships and junior full stack roles. I speak Spanish and English. [Email](mailto:jordanoguaman09@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jordan-guamán-0217a1270)
+## 🛠️ Tech stack
 
-## Selected projects
+<p align="center">
+  <img src="./assets/web.svg" width="335" alt="Web interfaces — React, Svelte, TypeScript and Next.js" />
+  <img src="./assets/api.svg" width="335" alt="Backend APIs — Node.js, FastAPI, Python and Spring" />
+  <br />
+  <img src="./assets/data.svg" width="335" alt="Databases — PostgreSQL, MongoDB, MySQL and SQLite" />
+  <img src="./assets/delivery.svg" width="335" alt="Testing and delivery — Jest, Docker, GitHub Actions and Git" />
+</p>
 
-| Project | What I worked on |
-| --- | --- |
-| [TaskFlow](https://github.com/GuamanJordan/TODO-REACT) | A task manager with email verification, priorities, and due dates. The React client calls a Node.js and Express API that stores tasks in MongoDB. |
-| [SymptoLeaf-AI](https://github.com/GuamanJordan/symptoleaf-ai-lab2) | I worked on quality and DevOps for a team building a FastAPI service that records plant diagnoses in Firestore. We check the API against Firebase emulators in GitHub Actions. |
-| [Software Testing Plugin](https://github.com/GuamanJordan/Plugin-Testing) | A Node.js tool that runs functional and load tests and displays the results in a React reporting interface. It also runs as an Electron desktop app. |
-| [Ecuadorian Sign Language for Android](https://github.com/GuamanJordan/AR-LenguaDeSenas) | I helped build an Android app for Ecuadorian Sign Language. It tracks hand movements with MediaPipe and displays signs through a 3D avatar in augmented reality. |
+<details>
+<summary><strong>More technologies I've worked with</strong></summary>
 
-I've also worked on **NexaCommerce**, an e-commerce platform with separate services for its catalog, cart, and checkout, and built **Power BI dashboards** from MySQL data using Python and pandas.
+- **Web** · JavaScript, Vite, Tailwind CSS
+- **APIs and data** · Express, Java, Spring Boot, C#, .NET, Cloud Firestore
+- **Testing and delivery** · pytest, Playwright, Docker Compose
+- **Mobile and computer vision** · Kotlin, Jetpack Compose, ARCore, MediaPipe, TensorFlow Lite
+- **Analytics** · pandas, Power BI
 
-## Technologies I've worked with
+</details>
 
-| Area | Technologies |
-| --- | --- |
-| Web interfaces | TypeScript, JavaScript, React, Next.js, Svelte, Vite, Tailwind CSS |
-| Backend APIs | Python, FastAPI, Node.js, Express, Java, Spring Boot, C#, .NET |
-| Databases | PostgreSQL, MongoDB, MySQL, SQLite, Cloud Firestore |
-| Testing and delivery | pytest, Jest, Playwright, GitHub Actions, Docker Compose |
-| Mobile and computer vision | Kotlin, Jetpack Compose, ARCore, MediaPipe, TensorFlow Lite |
+## 🚀 Selected projects
 
-## Courses and certifications
+✅ **[TaskFlow](https://github.com/GuamanJordan/TODO-REACT)**<br>
+Set a deadline in React, save the task through an Express API, and find it again by filtering your list. TaskFlow uses MongoDB for storage and verifies new accounts by email.
+
+🌱 **[SymptoLeaf-AI](https://github.com/GuamanJordan/symptoleaf-ai-lab2)**<br>
+I worked on quality and DevOps for a team building a FastAPI service that records plant diagnoses in Firestore. Our GitHub Actions workflow tests the API against Firebase emulators.
+
+🧪 **[Software Testing Plugin](https://github.com/GuamanJordan/Plugin-Testing)**<br>
+Run functional and load tests with Node.js, then explore the results in a React dashboard. The reporting interface also runs as an Electron desktop app.
+
+🤟 **[Ecuadorian Sign Language for Android](https://github.com/GuamanJordan/AR-LenguaDeSenas)**<br>
+I helped build an Android app that tracks hand movements with MediaPipe and displays Ecuadorian signs through a 3D avatar in augmented reality.
+
+I've also worked on **NexaCommerce**, an e-commerce platform with separate catalog, cart, and checkout services, and built **Power BI dashboards** from MySQL data using Python and pandas.
+
+## 🎓 Courses and certifications
 
 ### Claude Academy
 
-| Completed course | Credential |
-| --- | --- |
-| Introduction to Agent Skills | Completed · No badge issued |
-| Building with the Claude API | [Verify API badge](https://academy.claude.com/verify/1ade28c7e9f8f4fe8eea88853bb914e7) |
-| Introduction to Model Context Protocol | [Verify MCP badge](https://academy.claude.com/verify/1760f6a7ae0be333396f8a020eb5ab4b) |
-| Claude Code in Action | [Verify Claude Code badge](https://academy.claude.com/verify/f510ad7413fb3129e2a5e5c5f11598ec) |
+- [Building with the Claude API](https://academy.claude.com/verify/1ade28c7e9f8f4fe8eea88853bb914e7)
+- [Introduction to Model Context Protocol](https://academy.claude.com/verify/1760f6a7ae0be333396f8a020eb5ab4b)
+- [Claude Code in Action](https://academy.claude.com/verify/f510ad7413fb3129e2a5e5c5f11598ec)
+- Introduction to Agent Skills
 
 ### Other training
 
-| Year | Certification or course |
-| --- | --- |
-| 2025 | Oracle Data Platform 2025 Certified Foundations Associate — Oracle University |
-| 2025 | Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle University |
-| 2024 | Java Spring Boot Backend Development |
-| 2024 | OWASP Top 10 Web Application Security |
-| 2023 | RESTful API Design and Best Practices |
-| 2023 | Docker and Containerization Fundamentals |
+- **2025 · Oracle University** — Oracle Data Platform 2025 Certified Foundations Associate · Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- **2024** — Java Spring Boot Backend Development · OWASP Top 10 Web Application Security
+- **2023** — RESTful API Design and Best Practices · Docker and Containerization Fundamentals

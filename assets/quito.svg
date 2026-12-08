@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img" aria-labelledby="title desc">
+  <title id="title">Jordan Guamán · Junior Full Stack Developer</title>
+  <desc id="desc">Quito, Ecuador. A coral sun sets over a violet and teal illustration of the Andes.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".16" gradientUnits="objectBoundingBox">
+      <stop stop-color="#10142b"/><stop offset=".49" stop-color="#222044"/><stop offset="1" stop-color="#56416a"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffe1a1"/><stop offset=".55" stop-color="#ffae83"/><stop offset="1" stop-color="#f18597"/>
+    </linearGradient>
+    <linearGradient id="far" x2="1" y2=".2">
+      <stop stop-color="#51476e"/><stop offset="1" stop-color="#a77891"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2="1" y2=".3">
+      <stop stop-color="#302d52"/><stop offset=".64" stop-color="#554870"/><stop offset="1" stop-color="#796080"/>
+    </linearGradient>
+    <linearGradient id="near" x2="1" y2="0">
+      <stop stop-color="#202740"/><stop offset=".58" stop-color="#334e62"/><stop offset="1" stop-color="#41697a"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="960" height="256" rx="18"/></clipPath>
+    <clipPath id="disc"><circle cx="803" cy="100" r="63"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="256" fill="url(#sky)"/>
+    <g fill="#f5d9c8" opacity=".8">
+      <circle cx="541" cy="65" r="1.6"/><circle cx="588" cy="83" r="1"/>
+      <circle cx="639" cy="37" r="1.4"/><circle cx="673" cy="61" r="1"/>
+      <circle cx="716" cy="27" r="1.2"/><circle cx="907" cy="39" r="1.6"/>
+      <path d="m598 29 1.2 4.4 4 1.1-4 1.1-1.2 4.4-1.1-4.4-4.2-1.1 4.2-1.1z"/>
+    </g>
+    <circle cx="803" cy="100" r="73" fill="none" stroke="#ffd6aa" stroke-opacity=".23"/>
+    <circle cx="803" cy="100" r="81" fill="none" stroke="#ffd6aa" stroke-opacity=".1"/>
+    <circle cx="803" cy="100" r="63" fill="url(#sun)"/>
+    <g clip-path="url(#disc)" stroke="#8e6782" opacity=".7">
+      <path d="M737 115h132m-132 7h132m-132 8h132" fill="none" stroke-width="2"/>
+      <path d="M737 139h132m-132 10h132m-132 12h132" fill="none" stroke-width="4"/>
+    </g>
+    <path d="m428 235 75-38 44-38 23 7 55-49 20 10 35-38 40 45 21-6 28 19 60-46 28 23 19-7 34 8 50-31v162H428z" fill="url(#far)"/>
+    <path d="m393 256 92-41 63-14 46-39 29-12 52-54 12 4 8-7 16 19 14 9 18 19 30 21 20 5 31 21 44-22 39 3 83-54v142z" fill="url(#ridge)"/>
+    <path d="m643 128 32-32 12 4 8-7 16 19 14 9 10 11-24-13-8 3-15-11-16 15 3-13z" fill="#e8bbbf"/>
+    <path d="m533 205 60-32 43-21 40-36-29 36-38 21-26 18zm184-74 20 13 25 23-22-10z" fill="#82708e" opacity=".7"/>
+    <path d="m300 256 123-12 83-19 87-2 67-17 41 4 74-33 37-9 58-29 34-8 56-5v130z" fill="url(#near)"/>
+    <g fill="none" stroke="#8fc1bb" opacity=".4" stroke-width="1.3">
+      <path d="m576 245 43-9 49-14 38 3 72-32 46-13 52-24 52-11 32-1"/>
+      <path d="m635 248 35-10 40 2 77-33 44-13 50-23 51-12 28-1"/>
+      <path d="m725 249 67-28 46-14 49-22 48-12 25-2"/>
+    </g>
+    <g fill="#151e37">
+      <path d="m421 256 115-16 89-8 55-11 54 1 63 6 43-6 43 5 77-20v49z"/>
+      <path d="M715 223v-7h8v7zm21 1v-9h6v9zm24 2v-8h7v8zm34 4v-12h6v12zm16-4v-9h9v9zm35-2v-10h8v10zm22 3v-11h8v11zm40-3v-12h7v12z"/>
+    </g>
+    <g fill="#ffd5a1"><circle cx="720" cy="219" r=".9"/><circle cx="739" cy="218" r=".9"/><circle cx="799" cy="222" r=".9"/><circle cx="849" cy="217" r="1"/><circle cx="871" cy="219" r=".8"/></g>
+    <g font-family="Inter, 'DejaVu Sans', sans-serif">
+      <g transform="translate(46 43)" stroke="#9ce1d1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M0 1a7 7 0 0 1 14 0c0 5-7 11-7 11S0 6 0 1z"/><circle cx="7" cy="1" r="2"/>
+      </g>
+      <text x="72" y="51" fill="#b8e7db" font-size="17" font-weight="600" letter-spacing="2.4">QUITO, ECUADOR</text>
+      <text x="41" y="132" fill="#fff6e9" font-weight="700" font-size="65" letter-spacing="-2.4">Jordan Guamán</text>
+      <text x="46" y="179" fill="#f7cbb5" font-size="30" font-weight="500">Junior Full Stack Developer</text>
+    </g>
+    <g transform="translate(47 210)">
+      <rect width="33" height="3" rx="1.5" fill="#ffb688"/><rect x="38" width="15" height="3" rx="1.5" fill="#c4a3cb"/><rect x="58" width="8" height="3" rx="1.5" fill="#9bd7c9"/>
+    </g>
+  </g>
+</svg>
